@@ -13,4 +13,9 @@ Järjestelmän oletusselaimeksi asetettiin Google Chrome. Asetus tehtiin seuraav
 
 ![Kuva Windowsin Asetukset-sivusta](https://github.com/surfish101/OhjelmointiTA/blob/main/Docs/Pictures/os2.png)
 
-3. Avaa sovellukset (Applications)
+3. Avaa sovellukset (Apps)
+
+![Kuva Windowsin Sovellukset-sivusta](https://github.com/surfish101/OhjelmointiTA/blob/main/Docs/Pictures/os3.png)
+
+4. Valitse Oletussovellukset (Default apps)
+5. Valitse Internet-selain (Web Browser) ja vaihda selaimeksi Google Chrome
